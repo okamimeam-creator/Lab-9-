@@ -1,0 +1,52 @@
+{
+  "fine_tuned": {
+    "model": "fine_tuned_t5_reviews",
+    "test_samples": 50,
+    "test_loss": 3.7721,
+    "rouge1": 0.0972,
+    "rouge2": 0.0103,
+    "rougeL": 0.0918,
+    "avg_pred_words": 7.8,
+    "empty_predictions": 0,
+    "gen_runtime_sec": 35.67
+  },
+  "baseline_t5_small": {
+    "model": "base_t5_small",
+    "test_samples": 50,
+    "test_loss": 5.7015,
+    "rouge1": 0.0911,
+    "rouge2": 0.0221,
+    "rougeL": 0.0815,
+    "avg_pred_words": 10.76,
+    "empty_predictions": 0,
+    "gen_runtime_sec": 42.9
+  },
+  "delta": {
+    "test_loss_diff": -1.9294,
+    "rouge1_diff": 0.0061,
+    "rouge2_diff": -0.0118,
+    "rougeL_diff": 0.0103
+  },
+  "custom_inference": [
+    {
+      "review": "These dark chocolate almonds are super crunchy, not overly sweet, and arrived fresh in a resealable bag. Already ordered a second pack.",
+      "predicted_summary": "These chocolate almonds are super crunchy, not overly sweet"
+    },
+    {
+      "review": "Terrible coffee pods. Half of them burst in my machine and the coffee tasted burnt and watery. Complete waste of money.",
+      "predicted_summary": "The coffee tasted burnt and watery"
+    },
+    {
+      "review": "Good flavor overall, though a bit salty for my taste. Packaging was intact and delivery was fast.",
+      "predicted_summary": "Good flavor overall, though a bit salty for my taste"
+    },
+    {
+      "review": "My picky golden retriever devours these salmon treats every morning and his coat looks shinier too.",
+      "predicted_summary": "My picky golden retriever devours these treats every morning"
+    },
+    {
+      "review": "Way too expensive for such a tiny jar, and the lid was loose when it arrived.",
+      "predicted_summary": "Way too expensive for such a tiny jar"
+    }
+  ]
+}
